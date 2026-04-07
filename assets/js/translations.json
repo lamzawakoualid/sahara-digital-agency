@@ -1,0 +1,400 @@
+{
+  "ar": {
+    "meta": {
+      "homeTitle": "وكالة صحراء ديجيتال - الحلول الرقمية المتكاملة",
+      "contactTitle": "تواصل معنا - Sahara Digital Agency"
+    },
+    "nav": {
+      "home": "الرئيسية",
+      "about": "حولنا",
+      "services": "الخدمات",
+      "features": "لماذا نحن",
+      "blog": "المستجدات",
+      "contact": "تواصل معنا"
+    },
+    "hero": {
+      "subtitle": "أهلاً بك في وكالتنا",
+      "title": "حلول رقمية تصنع المستقبل",
+      "description": "هل تبحث عن التميز وزيادة أرباحك؟ نحن هنا لنقدم لك أفضل الحلول الرقمية بأعلى جودة وأسعار مناسبة. نوفر خدمات التصميم والتسويق الرقمي والاشتراكات المميزة والدعم الفني المتواصل.",
+      "discover": "ابدأ مشروعك الآن",
+      "howWorks": "استكشف خدماتنا"
+    },
+    "techStrip": {
+      "label": "تقنيات عالمية نستخدمها"
+    },
+    "about": {
+      "title": "نحن نقدم حلولاً رقمية متقدمة لنجاح عملك المستقبلي",
+      "description": "صحراء ديجيتال وكالة متخصصة في تقديم الحلول الرقمية الشاملة. نعمل على تطوير مشاريعك من خلال خدمات التصميم الاحترافي والتسويق الرقمي الفعّال والتطبيقات المتقدمة.",
+      "list1": "سرعة في التنفيذ والتسليم",
+      "list2": "جودة مضمونة في كل الخدمات",
+      "list3": "دعم فني متواصل طوال الوقت",
+      "more": "اكتشف مميزاتنا",
+      "experience": "10+ سنوات خبرة"
+    },
+    "services": {
+      "subtitle": "- خدماتنا الرئيسية -",
+      "title": "خدمات صحراء ديجيتال المتخصصة",
+      "description": "نقدم مجموعة شاملة من الخدمات الرقمية التي تشمل التصميم، تطوير المواقع والتطبيقات، إدارة السوشيال ميديا، التسويق الرقمي، والاشتراكات المميزة.",
+      "design": "خدمات التصميم",
+      "designDesc": "تصميم شعارات احترافية وهوية بصرية متكاملة ومنشورات سوشيال ميديا تعكس قوة علامتك التجارية.",
+      "webApps": "تطوير المواقع والتطبيقات",
+      "webAppsDesc": "تطوير مواقع احترافية وتطبيقات عصرية سريعة ومتجاوبة تساعد مشروعك على النمو والوصول بشكل أفضل.",
+      "marketing": "التسويق الرقمي (SMM)",
+      "marketingDesc": "زيادة المتابعين واللايكات والمشاهدات على جميع منصات التواصل الاجتماعي مع تفعيل حسابات الربح.",
+      "socialMedia": "إدارة السوشيال ميديا",
+      "socialMediaDesc": "إدارة حساباتك باحترافية عبر المحتوى والنشر والمتابعة اليومية لتحسين التفاعل وبناء حضور رقمي قوي.",
+      "premium": "اشتراكات Premium",
+      "premiumDesc": "Netflix و Spotify و Canva Pro و CapCut و VPN بأسعار مميزة وسهولة في الاشتراك.",
+      "additional": "خدمات إضافية",
+      "additionalDesc": "بيع اشتراكات IPTV وإدارة الحملات الإعلانية باحترافية وأي خدمة حسب احتياجات العميل.",
+      "readMore": "اطلب التفاصيل"
+    },
+    "features": {
+      "why": "- لماذا تختارنا -",
+      "title": "لماذا تختار صحراء ديجيتال؟",
+      "description": "نقدم مجموعة من المزايا التي تجعلنا الخيار الأفضل لمشروعك.",
+      "f1": "سرعة في التنفيذ",
+      "f1desc": "ننفذ جميع المشاريع بسرعة وكفاءة عالية لتلبية احتياجات عملك الفورية.",
+      "f2": "جودة مضمونة",
+      "f2desc": "نلتزم بجودة عالية في كل خدمة نقدمها لعملائنا.",
+      "f3": "دعم فني متواصل",
+      "f3desc": "فريق دعم متاح على مدار الساعة للرد على استفساراتك.",
+      "f4": "أسعار مناسبة",
+      "f4desc": "نقدم أسعاراً متنافسة ومرنة تناسب مختلف الميزانيات.",
+      "f5": "خبرة محترفة",
+      "f5desc": "فريق مؤهل وخبير في جميع تخصصات الحلول الرقمية.",
+      "f6": "نمو سريع",
+      "f6desc": "نركز على تحقيق نتائج ملموسة تساعد مشروعك على النمو بثبات."
+    },
+    "blog": {
+      "subtitle": "- آخر المستجدات -",
+      "title": "مساحة مخصصة للتحديثات والمحتوى القادم",
+      "description": "نشارك هنا قريبًا أحدث الأخبار والعروض ونصائح التسويق الرقمي المتعلقة بخدمات صحراء ديجيتال.",
+      "cta": "اطلب تحديثاتنا القادمة"
+    },
+    "articles": {
+      "subtitle": "أحدث المقالات التقنية",
+      "title": "Coming Soon",
+      "a1": {
+        "category": "تكنولوجيا",
+        "date": "10 يناير 2026",
+        "title": "مستقبل الذكاء الاصطناعي في المغرب"
+      },
+      "a2": {
+        "category": "تسويق",
+        "date": "05 يناير 2026",
+        "title": "كيف تتصدر نتائج بحث Google في 2026؟"
+      },
+      "a3": {
+        "category": "سوشيال ميديا",
+        "date": "01 يناير 2026",
+        "title": "أهمية الفيديو القصير في التسويق"
+      }
+    },
+    "testimonials": {
+      "subtitle": "آراء العملاء",
+      "title": "ماذا يقول عملاؤنا عنا؟",
+      "description": "آراء حقيقية من عملاء وثقوا بخدماتنا في التصميم والتسويق والتحول الرقمي.",
+      "t1": {
+        "text": "\"تعامل راقي واحترافية عالية. الموقع الجديد ضاعف عدد الاستفسارات لدينا.\"",
+        "name": "كريم بنجلون",
+        "role": "مدير شركة عقارية"
+      },
+      "t2": {
+        "text": "\"حملات السوشيال ميديا ساعدتنا على رفع التفاعل والمبيعات خلال فترة قصيرة.\"",
+        "name": "يوسف العلوي",
+        "role": "مدير علامة تجارية ناشئة"
+      },
+      "t3": {
+        "text": "\"الدعم كان سريعًا وواضحًا، وتمت مرافقتنا من الفكرة إلى التنفيذ الكامل.\"",
+        "name": "هبة بوعزة",
+        "role": "صاحبة مشروع خدمات"
+      }
+    },
+    "faq": {
+      "title": "هل لديك استفسارات؟ نحن هنا للإجابة!",
+      "workTogether": "تواصل معنا",
+      "q1": "01. ما هي الخدمات التي تقدمها Sahara Digital؟",
+      "a1": "نقدم مجموعة متكاملة من الخدمات الرقمية تشمل التصميم، إدارة وسائل التواصل الاجتماعي، التسويق الرقمي، والاشتراكات المميزة لمساعدتك على تطوير مشروعك وزيادة أرباحك.",
+      "q2": "02. كيف يمكنني البدء معكم؟",
+      "a2": "يمكنك البدء بسهولة عبر التواصل معنا من خلال الموقع أو الواتساب، وسنقترح عليك أفضل الحلول المناسبة لاحتياجاتك.",
+      "q3": "03. كم تستغرق مدة تنفيذ المشروع؟",
+      "a3": "تختلف مدة التنفيذ حسب نوع المشروع والخدمات المطلوبة، لكننا نحدد خطة زمنية واضحة قبل بدء العمل.",
+      "q4": "04. هل تقدمون ضمانًا على الخدمات؟",
+      "a4": "نعم، نحرص على تقديم خدمات عالية الجودة ونوفر تعديلات عند الحاجة لضمان رضاك عن النتيجة النهائية.",
+      "q5": "05. هل تقدمون دعمًا بعد انتهاء المشروع؟",
+      "a5": "بالتأكيد، نوفر دعمًا فنيًا بعد التسليم لضمان استمرارية عمل مشروعك بدون مشاكل."
+    },
+    "homeCta": {
+      "badge": "لنبدأ العمل",
+      "title": "هل لديك فكرة مشروع؟ دعنا ننفذها بامتياز.",
+      "description": "فريقنا جاهز للاستماع إليك وتقديم الاستشارة المجانية لتحويل فكرتك إلى واقع.",
+      "whatsapp": "تحدث معنا عبر واتساب",
+      "email": "تواصل عبر البريد",
+      "note": "* استشارة مجانية وسرية تامة لأفكارك"
+    },
+    "contactPage": {
+      "badge": "تواصل معنا",
+      "title": "تواصل معنا",
+      "description": "نحن هنا لمساعدتك في تحقيق أهدافك الرقمية. تواصل معنا اليوم ودعنا نبدأ رحلة النجاح معاً.",
+      "formTitle": "أرسل لنا رسالة",
+      "nameLabel": "الاسم *",
+      "namePlaceholder": "اسمك الكامل",
+      "phoneLabel": "رقم الهاتف",
+      "phonePlaceholder": "رقم هاتفك (اختياري)",
+      "emailLabel": "البريد الإلكتروني *",
+      "emailPlaceholder": "بريدك الإلكتروني",
+      "serviceLabel": "الخدمة المطلوبة",
+      "servicePlaceholder": "اختر الخدمة...",
+      "messageLabel": "الرسالة *",
+      "messagePlaceholder": "اكتب رسالتك هنا...",
+      "submit": "إرسال الرسالة",
+      "mailHelp": "سيتم فتح تطبيق البريد الإلكتروني لديك مع تعبئة الرسالة تلقائيًا.",
+      "whatsappTitle": "واتساب",
+      "whatsappDesc": "رد فوري خلال دقائق",
+      "whatsappAction": "تواصل الآن",
+      "callTitle": "مكالمة هاتفية",
+      "callDesc": "متاح خلال ساعات العمل",
+      "callAction": "اتصل بنا",
+      "infoTitle": "معلومات الاتصال",
+      "addressLabel": "العنوان",
+      "addressValue": "immeuble 22، centre ville، bureau 15 Av. Mohamed Diouri، بوجدور 71000",
+      "emailInfoLabel": "البريد الإلكتروني",
+      "hoursLabel": "ساعات العمل",
+      "hoursWeek": "الاثنين - الجمعة:\n9:00 ص - 6:00 م",
+      "hoursSaturday": "السبت:\n9:00 ص - 1:00 م",
+      "hoursSunday": "الأحد: مغلق",
+      "mapTitle": "موقعنا على الخريطة",
+      "mapDescription": "تفضل بزيارتنا في مكتبنا ببوجدور",
+      "mapAction": "الحصول على الاتجاهات",
+      "services": {
+        "design": "خدمات التصميم",
+        "marketing": "التسويق الرقمي",
+        "premium": "اشتراكات Premium",
+        "other": "خدمة أخرى"
+      }
+    },
+    "footer": {
+      "description": "وكالة متخصصة في تقديم الحلول الرقمية بأعلى جودة وأسعار مناسبة.",
+      "services": "الخدمات",
+      "logoDesign": "تصميم الشعارات",
+      "digitalMarketing": "تسويق رقمي",
+      "webDesign": "تصميم مواقع وتطبيقات",
+      "premiumSubs": "اشتراكات Premium",
+      "additionalServices": "خدمات إضافية",
+      "support": "الدعم والمتابعة",
+      "aboutAgency": "عن الوكالة",
+      "aboutCompany": "عن الشركة",
+      "portfolio": "لماذا نحن",
+      "blog": "المستجدات",
+      "news": "أخبارنا",
+      "contactUs": "تواصل معنا",
+      "callUs": "اتصل بنا",
+      "newsletter": "أدخل بريدك الإلكتروني",
+      "newsletterPending": "خدمة الاشتراك البريدي ستتوفر قريبًا. تواصل معنا مباشرة عبر الأرقام الموجودة أدناه.",
+      "company": "الشركة",
+      "location": "بوجدور، المغرب",
+      "phone": "07.27.83.63.25",
+      "phone2": "06.66.70.11.45"
+    }
+  },
+  "fr": {
+    "meta": {
+      "homeTitle": "Agence Sahara Digital - Solutions numériques intégrées",
+      "contactTitle": "Contactez-nous - Sahara Digital Agency"
+    },
+    "nav": {
+      "home": "Accueil",
+      "about": "À propos",
+      "services": "Services",
+      "features": "Pourquoi nous",
+      "blog": "Actualités",
+      "contact": "Contact"
+    },
+    "hero": {
+      "subtitle": "Bienvenue dans notre agence",
+      "title": "Des Solutions Digitales qui Créent l'Avenir",
+      "description": "Vous cherchez l'excellence et l'augmentation de vos bénéfices ? Nous sommes là pour vous offrir les meilleures solutions numériques avec une qualité élevée et des prix accessibles. Nous proposons la conception, le marketing numérique, les abonnements premium et un support technique continu.",
+      "discover": "Démarrez votre projet",
+      "howWorks": "Nos Services"
+    },
+    "techStrip": {
+      "label": "Technologies mondiales que nous utilisons"
+    },
+    "about": {
+      "title": "Nous proposons des solutions numériques avancées pour le succès futur de votre entreprise",
+      "description": "Sahara Digital est une agence spécialisée dans la fourniture de solutions numériques complètes. Nous développons vos projets grâce à des services de conception professionnels, un marketing numérique efficace et des applications avancées.",
+      "list1": "Rapidité d'exécution et de livraison",
+      "list2": "Qualité garantie dans tous les services",
+      "list3": "Support technique continu 24h/24",
+      "more": "Découvrir nos atouts",
+      "experience": "10+ ans d'expérience"
+    },
+    "services": {
+      "subtitle": "- Nos services principaux -",
+      "title": "Les services spécialisés de Sahara Digital",
+      "description": "Nous proposons un ensemble complet de services numériques incluant la conception, le développement web et mobile, la gestion des réseaux sociaux, le marketing numérique et les abonnements premium.",
+      "design": "Services de conception",
+      "designDesc": "Création de logos, d'identités visuelles et de visuels social media qui renforcent votre image de marque.",
+      "webApps": "Développement web et applications",
+      "webAppsDesc": "Création de sites professionnels et d'applications modernes, rapides et responsives pour faire grandir votre projet.",
+      "marketing": "Marketing numérique (SMM)",
+      "marketingDesc": "Augmentation des abonnés, des likes et des vues sur les plateformes sociales avec activation des comptes de monétisation.",
+      "socialMedia": "Gestion des réseaux sociaux",
+      "socialMediaDesc": "Gestion professionnelle de vos comptes avec contenu, publication et suivi pour renforcer votre présence digitale.",
+      "premium": "Abonnements Premium",
+      "premiumDesc": "Netflix, Spotify, Canva Pro, CapCut et VPN à des prix attractifs et avec une souscription simple.",
+      "additional": "Services supplémentaires",
+      "additionalDesc": "Vente d'abonnements IPTV, gestion professionnelle des campagnes publicitaires et autres services selon les besoins du client.",
+      "readMore": "Demander les détails"
+    },
+    "features": {
+      "why": "- Pourquoi nous choisir -",
+      "title": "Pourquoi choisir Sahara Digital ?",
+      "description": "Nous proposons plusieurs avantages qui font de nous le meilleur choix pour votre projet.",
+      "f1": "Rapidité d'exécution",
+      "f1desc": "Nous réalisons les projets rapidement et efficacement pour répondre à vos besoins immédiats.",
+      "f2": "Qualité garantie",
+      "f2desc": "Nous maintenons un niveau de qualité élevé dans chaque service fourni à nos clients.",
+      "f3": "Support technique continu",
+      "f3desc": "Une équipe d'assistance est disponible 24h/24 pour répondre à vos questions.",
+      "f4": "Prix abordables",
+      "f4desc": "Nous proposons des tarifs compétitifs et flexibles adaptés à différents budgets.",
+      "f5": "Expérience professionnelle",
+      "f5desc": "Une équipe qualifiée et expérimentée dans tous les domaines des solutions numériques.",
+      "f6": "Croissance rapide",
+      "f6desc": "Nous visons des résultats concrets qui aident votre activité à croître durablement."
+    },
+    "blog": {
+      "subtitle": "- Dernières actualités -",
+      "title": "Un espace dédié aux mises à jour et au contenu à venir",
+      "description": "Nous partagerons ici prochainement les dernières nouveautés, offres et conseils en marketing numérique liés aux services de Sahara Digital.",
+      "cta": "Recevoir nos prochaines actualités"
+    },
+    "articles": {
+      "subtitle": "Derniers articles techniques",
+      "title": "Coming Soon",
+      "a1": {
+        "category": "Technologie",
+        "date": "10 janvier 2026",
+        "title": "L'avenir de l'intelligence artificielle au Maroc"
+      },
+      "a2": {
+        "category": "Marketing",
+        "date": "05 janvier 2026",
+        "title": "Comment dominer les résultats Google en 2026 ?"
+      },
+      "a3": {
+        "category": "Réseaux sociaux",
+        "date": "01 janvier 2026",
+        "title": "L'importance de la vidéo courte dans le marketing"
+      }
+    },
+    "testimonials": {
+      "subtitle": "Témoignages clients",
+      "title": "Que disent nos clients de nous ?",
+      "description": "Des retours authentiques de clients qui nous ont fait confiance pour leur design, leur marketing et leur transformation digitale.",
+      "t1": {
+        "text": "\"Un accompagnement très professionnel. Le nouveau site a clairement augmenté le nombre de demandes reçues.\"",
+        "name": "Karim Benjelloun",
+        "role": "Directeur d'une agence immobilière"
+      },
+      "t2": {
+        "text": "\"Les campagnes sur les réseaux sociaux nous ont aidés à augmenter l'engagement et les ventes en peu de temps.\"",
+        "name": "Youssef Alaoui",
+        "role": "Responsable d'une marque émergente"
+      },
+      "t3": {
+        "text": "\"Le support a été rapide et clair, et nous avons été accompagnés de l'idée jusqu'à l'exécution complète.\"",
+        "name": "Hiba Bouazza",
+        "role": "Fondatrice d'un projet de services"
+      }
+    },
+    "faq": {
+      "title": "Vous avez des questions ? Nous sommes là pour répondre !",
+      "workTogether": "Contactez-nous",
+      "q1": "01. Quels services propose Sahara Digital ?",
+      "a1": "Nous proposons un ensemble complet de services numériques incluant la conception, la gestion des réseaux sociaux, le marketing digital et les abonnements premium afin d'aider votre projet à se développer.",
+      "q2": "02. Comment puis-je commencer avec vous ?",
+      "a2": "Vous pouvez commencer facilement en nous contactant via le site ou WhatsApp, et nous vous proposerons les meilleures solutions adaptées à vos besoins.",
+      "q3": "03. Combien de temps prend l'exécution du projet ?",
+      "a3": "La durée varie selon le type de projet et les services demandés, mais un calendrier clair est défini avant le démarrage.",
+      "q4": "04. Offrez-vous une garantie sur les services ?",
+      "a4": "Oui, nous veillons à fournir des services de qualité et nous proposons des ajustements si nécessaire pour garantir votre satisfaction.",
+      "q5": "05. Offrez-vous un support après la livraison ?",
+      "a5": "Bien sûr, nous assurons un support technique après la livraison afin de garantir la continuité de votre projet sans problème."
+    },
+    "homeCta": {
+      "badge": "Commençons",
+      "title": "Vous avez une idée de projet ? Réalisons-la avec excellence.",
+      "description": "Notre équipe est prête à vous écouter et à vous offrir une consultation gratuite pour transformer votre idée en réalité.",
+      "whatsapp": "Parler sur WhatsApp",
+      "email": "Contacter par email",
+      "note": "* Consultation gratuite et confidentialité totale pour vos idées"
+    },
+    "contactPage": {
+      "badge": "Contactez-nous",
+      "title": "Contactez-nous",
+      "description": "Nous sommes là pour vous aider à atteindre vos objectifs numériques. Contactez-nous aujourd'hui et commençons ensemble votre parcours vers le succès.",
+      "formTitle": "Envoyez-nous un message",
+      "nameLabel": "Nom *",
+      "namePlaceholder": "Votre nom complet",
+      "phoneLabel": "Téléphone",
+      "phonePlaceholder": "Votre numéro de téléphone (optionnel)",
+      "emailLabel": "Email *",
+      "emailPlaceholder": "Votre adresse email",
+      "serviceLabel": "Service demandé",
+      "servicePlaceholder": "Choisissez un service...",
+      "messageLabel": "Message *",
+      "messagePlaceholder": "Écrivez votre message ici...",
+      "submit": "Envoyer le message",
+      "mailHelp": "Votre application email s'ouvrira avec le message prérempli.",
+      "whatsappTitle": "WhatsApp",
+      "whatsappDesc": "Réponse rapide en quelques minutes",
+      "whatsappAction": "Contacter maintenant",
+      "callTitle": "Appel téléphonique",
+      "callDesc": "Disponible pendant les heures de travail",
+      "callAction": "Appelez-nous",
+      "infoTitle": "Informations de contact",
+      "addressLabel": "Adresse",
+      "addressValue": "immeuble 22, centre ville, bureau 15 Av. Mohamed Diouri, Boujdour 71000",
+      "emailInfoLabel": "Email",
+      "hoursLabel": "Heures d'ouverture",
+      "hoursWeek": "Lundi - Vendredi:\n9:00 - 18:00",
+      "hoursSaturday": "Samedi:\n9:00 - 13:00",
+      "hoursSunday": "Dimanche: Fermé",
+      "mapTitle": "Notre emplacement sur la carte",
+      "mapDescription": "Venez nous rendre visite dans notre bureau à Boujdour",
+      "mapAction": "Obtenir l'itinéraire",
+      "services": {
+        "design": "Services de conception",
+        "marketing": "Marketing numérique",
+        "premium": "Abonnements Premium",
+        "other": "Autre service"
+      }
+    },
+    "footer": {
+      "description": "Agence spécialisée dans la fourniture de solutions numériques de haute qualité à des prix accessibles.",
+      "services": "Services",
+      "logoDesign": "Conception de logos",
+      "digitalMarketing": "Marketing numérique",
+      "webDesign": "Sites web et applications",
+      "premiumSubs": "Abonnements Premium",
+      "additionalServices": "Services supplémentaires",
+      "support": "Support et suivi",
+      "aboutAgency": "À propos de l'agence",
+      "aboutCompany": "À propos de l'entreprise",
+      "portfolio": "Pourquoi nous",
+      "blog": "Actualités",
+      "news": "Nos nouveautés",
+      "contactUs": "Contactez-nous",
+      "callUs": "Appelez-nous",
+      "newsletter": "Entrez votre email",
+      "newsletterPending": "Le service d'abonnement par email sera disponible prochainement. Contactez-nous directement via les numéros ci-dessous.",
+      "company": "Entreprise",
+      "location": "Boujdour, Maroc",
+      "phone": "07.27.83.63.25",
+      "phone2": "06.66.70.11.45"
+    }
+  }
+}
